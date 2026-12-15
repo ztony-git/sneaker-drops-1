@@ -3,16 +3,14 @@ package com.pluralsight.sneakerdrops.models;
 public class Brand {
     private int brandId;
     private String name;
-    private String city;
-    private String country;
+    private Headquarters headquarters;
 
     public Brand() {}
 
-    public Brand(int brandId, String name, String city, String country) {
+    public Brand(int brandId, String name, Headquarters headquarters) {
         this.brandId = brandId;
         this.name = name;
-        this.city = city;
-        this.country = country;
+        this.headquarters = headquarters;
     }
 
     public int getBrandId() {
@@ -31,19 +29,11 @@ public class Brand {
         this.name = name;
     }
 
-    public String getCity() {
-        return city;
+    public Headquarters getHeadquarters() {
+        return headquarters;
     }
 
-    public void setCity(String city) {
-        this.city = city;
-    }
-
-    public String getCountry() {
-        return country;
-    }
-
-    public void setCountry(String country) {
-        this.country = country;
+    public void setHeadquarters(Headquarters headquarters) {
+        this.headquarters = headquarters;
     }
 }
